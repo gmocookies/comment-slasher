@@ -14,7 +14,7 @@ A small Python script that strips comments out of Java source files - handy for 
 
 ## Requirements
 
-- Python 3 (no external dependencies — it only uses `os`, `sys`, and `shutil`)
+- Python 3 (no external dependencies - it only uses `os`, `sys`, and `shutil`)
 
 ## Setup
 
